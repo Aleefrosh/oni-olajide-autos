@@ -1,0 +1,104 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Rockwell;
+}
+nav{
+    display: flex;
+    padding-left:100px ;
+    padding-right: 100px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: white;
+    height: 50px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.div-one{
+    display: flex;
+    gap: 120px;
+}
+.div-open{
+    display: flex;
+    justify-content: space-between;
+}
+h1{
+    
+}
+.p-ship{
+    font-size: 20px;
+     margin-top: 15px;
+     line-height: 10mm;
+}
+.sell-section{
+    margin-inline: 100px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 35px;
+}
+.line-p{
+    background-color: gray; height: 16px; width: 1px;
+}
+.mid-div{
+    display: flex; gap: 50px;
+}
+.sell-h1{
+margin-bottom: -20px;
+}
+.or-div{
+    display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 13px; 
+}
+.div-two{
+    width: 100%;
+    padding-left:100px ;
+    padding-right: 100px;
+    position: relative;
+    height: 350px;
+    margin-top: 50px;
+}
+.img-one{
+    width: 100%;
+    height: 350px;
+    position: relative;
+    z-index: 1;
+    
+}
+.inner-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.order-img{
+    width: 70px;
+    height: 70px;
+}
+.get{
+    line-height: 6.6mm;
+}
+.p-one{
+    font-size: 30px;
+    text-align: left;
+    position: absolute;
+    z-index: 2;
+    left: 710px;
+    top: 180px;
+    display: flex;
+    margin-right: 80px;
+    display: flex;
+    color: white;
+    line-height: 1cm;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+.div-three{
+    text-align: center;
+    margin-top: 35px;
+}
